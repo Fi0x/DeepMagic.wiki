@@ -15,7 +15,7 @@
 - [Surface Structures](Structures)
 - [Underground Structures](Structures)
 
-### Vegetation
+### [Vegetation](Vegetation)
 - Insanity Tree
 - Insanity Flower
 
