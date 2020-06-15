@@ -4,7 +4,7 @@
 - [Insanity Biome](InsanityBiome)
 
 ## [Dimensions](Dimensions)
-- Insanity Dimension
+- [Insanity Dimension](InsanityDimension)
 
 ## Structures
 ### Surface Structures
