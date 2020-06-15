@@ -1,5 +1,26 @@
 ## Insanity Blocks
+- Insanity Stone
+- Insanity Dirt
+- Insanity Grass
+- Insanity Planks
+- [Insanity Flower](InsanityFlower)
+- Insanity Log
+- Insanity Leaves
+- Insanity Sapling
 
 ## Fuctional Blocks
+- Defence Stone
+- Attack Stone
+- Speed Stone
+- Heal Stone
+- Vision Stone
+- Saturation Stone
+- Levitation Stone
+- Altar of Knowledge
+- Weather Controller
+- Time Controller
 
 ## Other Blocks
+- Deep Crystal Ores
+- Deep Crystal Block
+- Clean Stone Slab
