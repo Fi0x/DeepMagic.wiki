@@ -12,8 +12,8 @@
 - [Insanity Dimension](InsanityDimension)
 
 ### [Structures](Structures)
-- [Surface Structures](Structures#Surface Structures)
-- Underground Structures
+- [Surface Structures](Structures)
+- [Underground Structures](Structures)
 
 ### Vegetation
 - Insanity Tree
