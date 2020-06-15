@@ -1,5 +1,5 @@
 ## Insanity Blocks
-- Insanity Stone
+- [Insanity Stone](InsanityStone)
 - Insanity Dirt
 - Insanity Grass
 - Insanity Planks
