@@ -4,8 +4,8 @@
 - Very flat
 - Sky Color is Yellow
 - Surface is made out of Insanity Grass
-- Below the surface are some layers of Insanity Dirt
-- Below the Insanity Dirt is [Insanity Stone](InsanityStone) instead of regular stone
+- Below the surface are some layers of [Insanity Dirt](InsanityDirt)
+- Below the [Insanity Dirt](InsanityDirt) is [Insanity Stone](InsanityStone) instead of regular stone
 - On the surface are many small lakes
 
 ## [Vegetation](Vegetation)
