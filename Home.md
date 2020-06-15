@@ -4,7 +4,7 @@
 ## Mechanics
 [Mana](Mana)
 
-## World-generation
+## [World-generation](WorldGen)
 ### Biomes
 - Insanity Biome
 
