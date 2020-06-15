@@ -7,6 +7,7 @@ Mana
 ## World-generation
 ### Biomes
 - Insanity Biome
+
 ### Dimensions
 - Insanity Dimension
 
