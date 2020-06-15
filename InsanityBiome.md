@@ -1,5 +1,4 @@
-# Insanity Biome
-The insanity biome is a biome that has features of the Plains biome, but is very different from it.
+**The insanity biome is a biome that has features of the Plains biome, but is very different from it.**
 
 ## General layout
 - Very flat
