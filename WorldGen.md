@@ -18,4 +18,4 @@
 
 ## [Vegetation](Vegetation)
 - [Insanity Tree](InsanityTree)
-- Insanity Flower
+- [Insanity Flower](InsanityFlower)
