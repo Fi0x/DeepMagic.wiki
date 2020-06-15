@@ -17,7 +17,7 @@
 
 ### [Vegetation](Vegetation)
 - [Insanity Trees](InsanityTree)
-- Insanity Flower
+- [Insanity Flower](InsanityFlower)
 
 ## NPCs
 - Friendly
