@@ -10,5 +10,5 @@
 
 ## [Vegetation](Vegetation)
 - [Insanity Trees](InsanityTree)
-- Insanity Flowers
+- [Insanity Flower](InsanityFlower)
 - Regular Tall Grass
