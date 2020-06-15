@@ -5,7 +5,7 @@
 [Mana](Mana)
 
 ## [World-generation](WorldGen)
-### Biomes
+### [Biomes](Biomes)
 - Insanity Biome
 
 ### Dimensions
