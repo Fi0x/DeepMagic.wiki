@@ -7,15 +7,15 @@
 - [Insanity Dimension](InsanityDimension)
 
 ## [Structures](Structures)
-### Surface Structures
+### [Surface Structures](Structures)
 - Small Mage House
 - Normal Mage House
 - Rock Troll Cave
 - Upgrade Shrine
 
-### Underground Structures
+### [Underground Structures](Structures)
 - Dungeon
 
-## Vegetation
+## [Vegetation](Vegetation)
 - Insanity Tree
 - Insanity Flower
