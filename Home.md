@@ -20,9 +20,9 @@
 - [Insanity Flower](InsanityFlower)
 
 ## [NPCs](NPCs)
-- Friendly
-- Passive
-- Hostile
+- [Friendly](NPCs)
+- [Passive](NPCs)
+- [Hostile](NPCs)
 
 ## Items
 - Armor
