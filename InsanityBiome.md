@@ -12,3 +12,8 @@
 - [Insanity Trees](InsanityTree)
 - [Insanity Flower](InsanityFlower)
 - Regular Tall Grass
+
+## [NPCs](NPCs)
+- Insanity Cow
+- Giant
+- Hovering Orb
