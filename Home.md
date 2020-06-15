@@ -6,7 +6,7 @@
 
 ## [World-generation](WorldGen)
 ### [Biomes](Biomes)
-- Insanity Biome
+- [Insanity Biome](InsanityBiome)
 
 ### Dimensions
 - Insanity Dimension
