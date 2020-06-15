@@ -16,7 +16,7 @@
 - [Underground Structures](Structures)
 
 ### [Vegetation](Vegetation)
-- Insanity Tree
+- [Insanity Trees](InsanityTree)
 - Insanity Flower
 
 ## NPCs
