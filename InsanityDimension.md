@@ -7,7 +7,7 @@
 ## [Biomes](Biomes)
 - [Insanity Biome](InsanityBiome)
 
-## Structures
+## [Structures](Structures)
 - Small Mage House
 - Normal Mage House
 - Insanity Rock Troll Cave
