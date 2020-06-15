@@ -1,4 +1,3 @@
-# Mana
 ### General Information
 Each Player has his own mana that can be used in multiple ways
 
