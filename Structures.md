@@ -4,8 +4,6 @@
 - Small Mage House
 - Normal Mage House
 - Rock Troll Caves
-  - Insanity
-  - Normal
 - Upgrade-Shrine
 
 ### Underground Structures
