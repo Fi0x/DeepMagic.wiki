@@ -2,7 +2,7 @@
 This mod adds many new World-generation features that are listed below
 
 ## [Biomes](Biomes)
-- Insanity Biome
+- [Insanity Biome](InsanityBiome)
 
 ## Dimensions
 - Insanity Dimension
