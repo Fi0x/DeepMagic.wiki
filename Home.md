@@ -24,7 +24,7 @@
 - [Passive](NPCs)
 - [Hostile](NPCs)
 
-## Items
+## [Items](Items)
 - Armor
 - Tools
 - Food
