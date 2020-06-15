@@ -8,7 +8,7 @@
 ### [Biomes](Biomes)
 - [Insanity Biome](InsanityBiome)
 
-### Dimensions
+### [Dimensions](Dimensions)
 - Insanity Dimension
 
 ### Structures
