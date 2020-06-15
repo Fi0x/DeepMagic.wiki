@@ -31,7 +31,7 @@
 - [Magic Items](Items)
 - [Other Items](Items)
 
-## Blocks
-- Insanity Blocks
-- Functional Blocks
-- Other Blocks
+## [Blocks](Blocks)
+- [Insanity Blocks](Blocks)
+- [Functional Blocks](Blocks)
+- [Other Blocks](Blocks)
