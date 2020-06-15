@@ -8,7 +8,7 @@
 - Below the Insanity Dirt is Insanity Stone instead of regular stone
 - On the surface are many small lakes
 
-## Vegetation
+## [Vegetation](Vegetation)
 - Insanity Trees
 - Insanity Flowers
 - Regular Tall Grass
