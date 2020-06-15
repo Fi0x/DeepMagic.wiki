@@ -19,7 +19,7 @@
 - [Insanity Trees](InsanityTree)
 - [Insanity Flower](InsanityFlower)
 
-## NPCs
+## [NPCs](NPCs)
 - Friendly
 - Hostile
 - Passive
