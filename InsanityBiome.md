@@ -9,6 +9,6 @@
 - On the surface are many small lakes
 
 ## [Vegetation](Vegetation)
-- [Insanity Trees](Insanity Tree)
+- [Insanity Trees](InsanityTree)
 - Insanity Flowers
 - Regular Tall Grass
