@@ -6,7 +6,7 @@
 ## [Dimensions](Dimensions)
 - [Insanity Dimension](InsanityDimension)
 
-## Structures
+## [Structures](Structures)
 ### Surface Structures
 - Small Mage House
 - Normal Mage House
