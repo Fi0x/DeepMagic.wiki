@@ -1,0 +1,22 @@
+# World-generation
+This mod adds many new World-generation features that are listed below
+
+## Biomes
+- Insanity Biome
+
+## Dimensions
+- Insanity Dimension
+
+## Structures
+### Surface Structures
+- Small Mage House
+- Normal Mage House
+- Rock Troll Cave
+- Upgrade Shrine
+
+### Underground Structures
+- Dungeon
+
+## Vegetation
+- Insanity Tree
+- Insanity Flower
