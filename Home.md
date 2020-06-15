@@ -25,11 +25,11 @@
 - [Hostile](NPCs)
 
 ## [Items](Items)
-- Armor
-- Tools
-- Food
-- Magic Items
-- Other Items
+- [Armor](Items)
+- [Tools](Items)
+- [Food](Items)
+- [Magic Items](Items)
+- [Other Items](Items)
 
 ## Blocks
 - Insanity Blocks
