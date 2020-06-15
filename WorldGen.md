@@ -14,8 +14,8 @@
 - Upgrade Shrine
 
 ### [Underground Structures](Structures)
-- Dungeon
+- Dungeon (not yet implemented)
 
 ## [Vegetation](Vegetation)
-- Insanity Tree
+- [Insanity Tree](InsanityTree)
 - Insanity Flower
