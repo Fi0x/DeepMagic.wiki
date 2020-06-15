@@ -11,7 +11,7 @@
 ### [Dimensions](Dimensions)
 - [Insanity Dimension](InsanityDimension)
 
-### Structures
+### [Structures](Structures)
 - Surface Structures
 - Underground Structures
 
