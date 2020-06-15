@@ -1,3 +1,3 @@
 **This mod adds the following plants to your game**
-- Insanity Tree
+- [Insanity Tree](InsanityTree)
 - Insanity Flower
