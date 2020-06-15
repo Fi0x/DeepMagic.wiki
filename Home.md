@@ -4,6 +4,7 @@ In here, you can find information about all the different features this mod offe
 ## Mechanics
 
 ## Dimensions
+[Insanity Dimension](InsanityDimension)
 
 ## Structures
 
