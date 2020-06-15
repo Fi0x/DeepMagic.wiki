@@ -1,1 +1,1 @@
-# Dimensions
+# Insanity Dimension
