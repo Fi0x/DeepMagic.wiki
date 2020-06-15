@@ -1,3 +1,2 @@
-# Dimensions
-Currently this mod only adds one new dimension.
-- Insanity Dimension
+**Currently this mod only adds one new dimension.**
+- [Insanity Dimension](InsanityDimension)
