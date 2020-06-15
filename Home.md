@@ -21,8 +21,8 @@
 
 ## [NPCs](NPCs)
 - Friendly
-- Hostile
 - Passive
+- Hostile
 
 ## Items
 - Armor
