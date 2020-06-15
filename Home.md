@@ -12,7 +12,7 @@
 - [Insanity Dimension](InsanityDimension)
 
 ### [Structures](Structures)
-- Surface Structures
+- [Surface Structures](Structures#Surface Structures)
 - Underground Structures
 
 ### Vegetation
