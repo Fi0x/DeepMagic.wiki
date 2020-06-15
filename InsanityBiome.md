@@ -1,0 +1,15 @@
+# Insanity Biome
+The insanity biome is a biome that has features of the Plains biome, but is very different from it.
+
+## General layout
+- Very flat
+- Sky Color is Yellow
+- Surface is made out of Insanity Grass
+- Below the surface are some layers of Insanity Dirt
+- Below the Insanity Dirt is Insanity Stone instead of regular stone
+- On the surface are many small lakes
+
+## Vegetation
+- Insanity Trees
+- Insanity Flowers
+- Regular Tall Grass
