@@ -1,21 +1,36 @@
 # Welcome to the DeepMagic wiki!
-In here, you can find information about all the different features this mod offers.
+**In here, you can find information about all the different features this mod offers.**
 
 ## Mechanics
-[Mana](Mana)
+Mana
 
-## Dimensions
-- [Insanity Dimension](InsanityDimension)
+## World-generation
+### Biomes
+- Insanity Biome
+### Dimensions
+- Insanity Dimension
 
-## Structures
-### [Surface Structures](SurfaceStructures)
-- [Mage House](MageHouse)
-- [Small Mage House](MageHouseSmall)
-- [Rock Troll Cave](RockTrollCave)
-### [Underground Structures](UndergroundStructures)
+### Structures
+- Surface Structures
+- Underground Structures
+
+### Vegetation
+- Insanity Tree
+- Insanity Flower
 
 ## NPCs
-
-## Blocks
+- Friendly
+- Hostile
+- Passive
 
 ## Items
+- Armor
+- Tools
+- Food
+- Magic Items
+- Other Items
+
+## Blocks
+- Insanity Blocks
+- Functional Blocks
+- Other Blocks
