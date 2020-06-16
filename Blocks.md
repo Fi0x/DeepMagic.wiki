@@ -2,7 +2,7 @@
 - [Insanity Stone](InsanityStone)
 - [Insanity Dirt](InsanityDirt)
 - [Insanity Grass](InsanityGrass)
-- Insanity Planks
+- [Insanity Planks](InsanityPlanks)
 - [Insanity Flower](InsanityFlower)
 - Insanity Log
 - Insanity Leaves
