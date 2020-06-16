@@ -1,10 +1,13 @@
-## Friendly
+## Passives
 - Insanity Cow
 
-## Passive
+## Neutrals
 - Rock Troll
 - Spiky Slime (removed)
 
-## Hostile
+## Hostiles
 - Giant
 - Hovering Orb
+
+## Bosses
+- Nether Worm (not fully implemented)
