@@ -4,7 +4,7 @@
 - [Insanity Grass](InsanityGrass)
 - [Insanity Planks](InsanityPlanks)
 - [Insanity Flower](InsanityFlower)
-- Insanity Log
+- [Insanity Log](InsanityLog)
 - Insanity Leaves
 - Insanity Sapling
 
