@@ -5,7 +5,7 @@
 - [Insanity Dirt](InsanityDirt)
 - [Insanity Grass](InsanityGrass)
 - [Insanity Planks](InsanityPlanks)
-- Insanity Wood Slab
+- [Insanity Wood Slab](InsanityWoodSlab)
 - Insanity Wood Stairs
 - [Insanity Flower](InsanityFlower)
 - [Insanity Log](InsanityLog)
