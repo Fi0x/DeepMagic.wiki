@@ -1,8 +1,12 @@
 ## Insanity Blocks
 - [Insanity Stone](InsanityStone)
+- Insanity Stone Slab
+- Insanity Stone Stairs
 - [Insanity Dirt](InsanityDirt)
 - [Insanity Grass](InsanityGrass)
 - [Insanity Planks](InsanityPlanks)
+- Insanity Wood Slab
+- Insanity Wood Stairs
 - [Insanity Flower](InsanityFlower)
 - [Insanity Log](InsanityLog)
 - Insanity Leaves
@@ -24,3 +28,4 @@
 - Deep Crystal Ores
 - Deep Crystal Block
 - Clean Stone Slab
+- Clean Stone Stairs
