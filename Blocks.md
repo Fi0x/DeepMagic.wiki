@@ -10,7 +10,7 @@
 - [Insanity Flower](InsanityFlower)
 - [Insanity Log](InsanityLog)
 - [Insanity Leaves](InsanityLeaves)
-- Insanity Sapling
+- [Insanity Sapling](InsanitySapling)
 
 ## Fuctional Blocks
 - Defence Stone
