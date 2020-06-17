@@ -1,7 +1,7 @@
 ## Insanity Blocks
 - [Insanity Stone](InsanityStone)
 - [Insanity Stone Slab](InsanityStoneSlab)
-- Insanity Stone Stairs
+- [Insanity Stone Stairs](InsanityStoneStairs)
 - [Insanity Dirt](InsanityDirt)
 - [Insanity Grass](InsanityGrass)
 - [Insanity Planks](InsanityPlanks)
