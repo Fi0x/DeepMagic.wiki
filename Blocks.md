@@ -9,7 +9,7 @@
 - [Insanity Wood Stairs](InsanityWoodStairs)
 - [Insanity Flower](InsanityFlower)
 - [Insanity Log](InsanityLog)
-- Insanity Leaves
+- [Insanity Leaves](InsanityLeaves)
 - Insanity Sapling
 
 ## Fuctional Blocks
