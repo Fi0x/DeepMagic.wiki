@@ -3,6 +3,7 @@
 
 ## Neutrals
 - Rock Troll
+- Mage of the depths
 - Spiky Slime (removed)
 
 ## Hostiles
