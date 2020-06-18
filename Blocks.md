@@ -17,7 +17,7 @@
 - [Attack Stone](AttackStone)
 - [Speed Stone](SpeedStone)
 - [Heal Stone](HealStone)
-- Vision Stone
+- [Vision Stone](VisionStone)
 - Saturation Stone
 - Levitation Stone
 - Altar of Knowledge
