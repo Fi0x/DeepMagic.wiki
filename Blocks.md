@@ -18,7 +18,7 @@
 - [Speed Stone](SpeedStone)
 - [Heal Stone](HealStone)
 - [Vision Stone](VisionStone)
-- Saturation Stone
+- [Saturation Stone](SaturationStone)
 - Levitation Stone
 - Altar of Knowledge
 - Weather Controller
