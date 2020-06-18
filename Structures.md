@@ -5,6 +5,7 @@
 - Normal Mage House
 - Rock Troll Caves
 - Upgrade-Shrine
+- Insanity Oasis
 
 ### Underground Structures
 - Dungeon (not yet implemented)
