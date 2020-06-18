@@ -25,7 +25,7 @@
 - [Time Controller](TimeController)
 
 ## Other Blocks
-- Deep Crystal Ores
+- [Deep Crystal Ores](DeepCrystalOre)
 - Deep Crystal Block
 - Clean Stone Slab
 - Clean Stone Stairs
