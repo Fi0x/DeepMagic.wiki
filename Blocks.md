@@ -19,7 +19,7 @@
 - [Heal Stone](HealStone)
 - [Vision Stone](VisionStone)
 - [Saturation Stone](SaturationStone)
-- Levitation Stone
+- [Levitation Stone](LevitationStone)
 - Altar of Knowledge
 - Weather Controller
 - Time Controller
