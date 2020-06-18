@@ -1,5 +1,5 @@
 ## General Information
-- Required to access the skilltree of a player
+- Required to access the [skilltree](Skilltree) of a player
 
 ## Crafting
 - Currently there is no crafting recipe
