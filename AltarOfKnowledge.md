@@ -5,4 +5,4 @@
 - Currently there is no crafting recipe
 
 ## [World-generation](WorldGen)
-- Generates as part of the [shrine](Shrine) structure
+- Generates as part of the [shrine structure](Shrine)
