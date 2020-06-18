@@ -22,7 +22,7 @@
 - [Levitation Stone](LevitationStone)
 - [Altar of Knowledge](AltarOfKnowledge)
 - [Weather Controller](WeatherController)
-- Time Controller
+- [Time Controller](TimeController)
 
 ## Other Blocks
 - Deep Crystal Ores
