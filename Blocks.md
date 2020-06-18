@@ -13,7 +13,7 @@
 - [Insanity Sapling](InsanitySapling)
 
 ## Fuctional Blocks
-- Defence Stone
+- [Defence Stone](DefenceStone)
 - Attack Stone
 - Speed Stone
 - Heal Stone
