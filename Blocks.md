@@ -27,5 +27,5 @@
 ## Other Blocks
 - [Deep Crystal Ores](DeepCrystalOre)
 - [Deep Crystal Block](DeepCrystalBlock)
-- Clean Stone Slab
+- [Clean Stone Slab](CleanStoneSlab)
 - Clean Stone Stairs
