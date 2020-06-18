@@ -28,4 +28,4 @@
 - [Deep Crystal Ores](DeepCrystalOre)
 - [Deep Crystal Block](DeepCrystalBlock)
 - [Clean Stone Slab](CleanStoneSlab)
-- Clean Stone Stairs
+- [Clean Stone Stairs](CleanStoneStairs)
