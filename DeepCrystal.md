@@ -3,4 +3,4 @@
 - A crystal that contains the power of the depths
 
 ## Crafting
-- Can be obtained by smelting deep crystal powder
+- Can be obtained by smelting [deep crystal powder](DeepCrystalPowder)
