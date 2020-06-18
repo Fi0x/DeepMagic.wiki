@@ -1,5 +1,5 @@
 ## Drops
-- 1-4 deep crystal powder
+- 1-4 [deep crystal powder](DeepCrystalPowder)
 
 ## [World-generation](WorldGen)
 - Nether: nether variant
