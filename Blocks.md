@@ -21,7 +21,7 @@
 - [Saturation Stone](SaturationStone)
 - [Levitation Stone](LevitationStone)
 - [Altar of Knowledge](AltarOfKnowledge)
-- Weather Controller
+- [Weather Controller](WeatherController)
 - Time Controller
 
 ## Other Blocks
