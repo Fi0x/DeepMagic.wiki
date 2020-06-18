@@ -20,7 +20,7 @@
 - [Vision Stone](VisionStone)
 - [Saturation Stone](SaturationStone)
 - [Levitation Stone](LevitationStone)
-- Altar of Knowledge
+- [Altar of Knowledge](AltarOfKnowledge)
 - Weather Controller
 - Time Controller
 
