@@ -16,7 +16,7 @@
 - [Defence Stone](DefenceStone)
 - [Attack Stone](AttackStone)
 - [Speed Stone](SpeedStone)
-- Heal Stone
+- [Heal Stone](HealStone)
 - Vision Stone
 - Saturation Stone
 - Levitation Stone
