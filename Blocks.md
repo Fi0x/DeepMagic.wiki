@@ -14,7 +14,7 @@
 
 ## Fuctional Blocks
 - [Defence Stone](DefenceStone)
-- Attack Stone
+- [Attack Stone](AttackStone)
 - Speed Stone
 - Heal Stone
 - Vision Stone
