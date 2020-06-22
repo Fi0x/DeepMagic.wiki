@@ -3,6 +3,7 @@
 
 ## Mechanics
 [Mana](Mana)
+Skills
 
 ## [World-generation](WorldGen)
 ### [Biomes](Biomes)
