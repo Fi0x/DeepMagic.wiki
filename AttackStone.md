@@ -3,4 +3,4 @@
 - Damages [mobs](NPCs) that walk on it
 
 ## Crafting
-- Currently no crafting recipe
+- WIP
