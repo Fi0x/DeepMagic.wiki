@@ -13,6 +13,6 @@
 - Regular Tall Grass
 
 ## [NPCs](NPCs)
-- Insanity Cow
+- [Insanity Cow](InsanityCow)
 - Giant
 - Hovering Orb
