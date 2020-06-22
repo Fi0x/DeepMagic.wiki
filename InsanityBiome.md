@@ -14,5 +14,5 @@
 
 ## [NPCs](NPCs)
 - [Insanity Cow](InsanityCow)
-- Giant
+- [Giant](Giant)
 - Hovering Orb
