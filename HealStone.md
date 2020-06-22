@@ -3,4 +3,4 @@
 - Gives players a regeneration effect
 
 ## Crafting
-- No recipe implemented
+- WIP
