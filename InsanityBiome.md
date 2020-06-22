@@ -15,4 +15,4 @@
 ## [NPCs](NPCs)
 - [Insanity Cow](InsanityCow)
 - [Giant](Giant)
-- Hovering Orb
+- [Hovering Orb](HoveringOrb)
