@@ -2,7 +2,7 @@
 - Required to access the [skilltree](Skilltree) of a player
 
 ## Crafting
-- Currently there is no crafting recipe
+- WIP
 
 ## [World-generation](WorldGen)
 - Generates as part of the [shrine structure](Shrine)
