@@ -16,4 +16,3 @@
 - Insanity Cow
 - Giant
 - Hovering Orb
-- Depth Mage
