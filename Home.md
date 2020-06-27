@@ -32,7 +32,7 @@
 - [Magic Items](Items)
 - [Other Items](Items)
 
-## [Blocks](Blocks)
+## [Blocks/Fluids](Blocks)
 - [Insanity Blocks](Blocks)
 - [Functional Blocks](Blocks)
 - [Other Blocks](Blocks)
