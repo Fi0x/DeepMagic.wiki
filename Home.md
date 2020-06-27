@@ -36,3 +36,5 @@
 - [Insanity Blocks](Blocks)
 - [Functional Blocks](Blocks)
 - [Other Blocks](Blocks)
+
+## [Commands](Commands)
