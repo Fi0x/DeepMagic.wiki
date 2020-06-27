@@ -29,3 +29,6 @@
 - [Deep Crystal Block](DeepCrystalBlock)
 - [Clean Stone Slab](CleanStoneSlab)
 - [Clean Stone Stairs](CleanStoneStairs)
+
+## Fluids
+- Insanity Water
