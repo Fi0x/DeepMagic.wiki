@@ -1,6 +1,8 @@
 # Welcome to the DeepMagic wiki!
 **In here, you can find information about all the different features this mod offers.**
 
+If there is anything missing or wrong in this wiki, please let me know in the [Github Issues](https://github.com/Fi0x/DeepMagic/issues)
+
 ## Mechanics
 - [Mana](Mana)
 - Skills
