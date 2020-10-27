@@ -8,8 +8,7 @@
 - [Insanity Biome](InsanityBiome)
 
 ## [Structures](Structures)
-- [Small Mage House](SmallMageHouse)
-- Normal Mage House
+- [Mage Houses](MageHouse)
 - Insanity Rock Troll Cave
 - Upgrade-Shrine
 - Dungeon (WIP)
