@@ -11,4 +11,4 @@
 - [Mage Houses](MageHouse)
 - [Insanity Rock Troll Cave](RockTrollCave)
 - [Upgrade-Shrine](Shrine)
-- [Dungeon](Dungeon) (WIP)
+- [Dungeons](Dungeon) (WIP)
