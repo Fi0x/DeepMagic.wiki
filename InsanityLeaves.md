@@ -8,5 +8,4 @@
 - 0-1 Insanity Apple
 
 ## [World-generation](WorldGen)
-- Part of the [Insanity Tree](InsanityTree)
-- [Insanity Biome](InsanityBiome)
+- [Insanity Biome](InsanityBiome) as part of the [Insanity Tree](InsanityTree)
