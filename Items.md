@@ -12,8 +12,8 @@
 - Deep Crystal Hoe
 
 ## Food
-- Crystal Infused Apple
-- Insanity Apple
+- [Crystal Infused Apple](CrystalInfusedApple)
+- [Insanity Apple](InsanityApple)
 
 ## Magic Items
 - Teleportation Crystal
