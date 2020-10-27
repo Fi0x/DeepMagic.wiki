@@ -5,7 +5,7 @@ If there is anything missing or wrong in this wiki, please let me know in the [G
 
 ## Mechanics
 - [Mana](Mana)
-- Skills
+- [Skills](Skills)
 
 ## [World-generation](WorldGen)
 ### [Biomes](Biomes)
