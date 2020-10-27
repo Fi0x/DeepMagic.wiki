@@ -9,3 +9,4 @@
 
 ## [World-generation](WorldGen)
 - Part of the [Insanity Tree](InsanityTree)
+- [Insanity Biome](InsanityBiome)
