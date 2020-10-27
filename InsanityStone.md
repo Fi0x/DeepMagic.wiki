@@ -6,4 +6,4 @@
 - 0-2 Insanity Stone
 
 ## [World-generation](WorldGen)
-- [Insanity Biome](InsanityBiome)
+- [Insanity Biome](InsanityBiome) below the [insanity dirt](InsanityDirt)
