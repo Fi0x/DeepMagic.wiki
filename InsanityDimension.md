@@ -9,6 +9,6 @@
 
 ## [Structures](Structures)
 - [Mage Houses](MageHouse)
-- Insanity Rock Troll Cave
-- Upgrade-Shrine
-- Dungeon (WIP)
+- [Insanity Rock Troll Cave](RockTrollCave)
+- [Upgrade-Shrine](Shrine)
+- [Dungeon](Dungeon) (WIP)
