@@ -35,21 +35,21 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Stream | Caster | Like a beam, but has a wider and shorter range | Range, Radius | ? |
 | Touch | Caster | Applies an effect on the block or entity that the caster looks at | - | Magic Flow Controller + Button |
 | Auto Smelt | Modifier | All mined blocks are smelted automatically | - | Magic Powder + Lava Bucket |
-| Damage | Modifier | Increases the damage by 0.5 hearts | - | ? |
+| Damage | Modifier | Increases the damage by 0.5 hearts | - | Magic Powder + Iron Sword |
 | Duration | Modifier | Increases the duration or the amount of iterations by 1(s) | - | Magic Powder + Clock + Redstone Repeater |
 | Environmental Damage | Modifier | Allows explosions to destroy terrain | - | Magic Powder + Iron Shovel + Iron Pickaxe + Iron Axe |
 | Fortune | Modifier | Increases the fortune level by 1 | - | Magic Powder + Lapis Block + Diamond |
 | Gravity | Modifier | Applies gravity | - | Magic Powder + Obsidian |
-| Heal Power | Modifier | Increases the amount of HP healed | - |  |
+| Heal Power | Modifier | Increases the amount of HP healed by 0.5 hearts | - | Magic Powder + Golden Apple |
 | Looting | Modifier | Increases the looting level | - | Magic Powder + Lapis Block + Diamond |
 | Piercing | Modifier | Allows a caster part to pierce through entities | - | Magic Powder + Diamond Sword |
-| Power | Modifier | Increases the power by 1 | - |  |
-| Radius | Modifier | Increases the radius by 1 | - |  |
+| Power | Modifier | Increases the power by 1 | - | Magic Powder + Coal + Iron Ingot + Gold Ingot + Diamond |
+| Radius | Modifier | Increases the radius by 1 | - | Magic Powder + Compass |
 | Range | Modifier | Increases the range by 1 | - | Magic Powder + Arrow |
-| Ricochet | Modifier | Allows a caster part to ricochet off blocks | - |  |
-| Silk Touch | Modifier | Mines blocks with silk touch | - |  |
-| Split | Modifier | Splits a caster part into two weaker ones | - |  |
-| Tick Speed | Modifier | Increases the tick speed of something | - |  |
+| Ricochet | Modifier | Allows a caster part to ricochet off blocks | - | Magic Powder + Slimeball |
+| Silk Touch | Modifier | Mines blocks with silk touch | - | ? |
+| Split | Modifier | Splits a caster part into two weaker ones | - | ? |
+| Tick Speed | Modifier | Increases the tick speed of something | - | Magic Powder + Clock + Magic Sigil |
 | Deflect | Effect |  |  |  |
 | Feather Fall | Effect |  |  |  |
 | Haste | Effect |  |  |  |
