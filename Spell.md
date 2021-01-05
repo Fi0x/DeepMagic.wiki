@@ -26,26 +26,26 @@ An effect is executed using a caster part. If an effect has no caster part prior
 
 | Name | Type | Effect | Modifiers | Required Items |
 | --- | --- | --- | --- | --- |
-| Area of Effect | Caster | Applies an effect in radius around the cast-location | Radius | Splash Potion |
-| Beam | Caster | Creates a beam that applies an effect to the first target that gets hit with the beam. | Range |  |
-| Iterate | Caster | Executes another Caster type each time it iterates (Default 4 times) | Duration |  |
-| Projectile | Caster | Creates a projectile that applies an effect at the location of impact | Range | Snowball |
-| Rune | Caster | Creates a rune that executes the rest of the spell | - |  |
-| Self | Caster | Applies an effect on the entity that used this part | - |  |
-| Stream | Caster | Like a beam, but has a wider and shorter range | Range, Radius |  |
-| Touch | Caster | Applies an effect on the block or entity that the caster looks at | - |  |
-| Auto Smelt | Modifier | All mined blocks are smelted automatically | - | Lava Bucket |
-| Damage | Modifier | Increases the damage by 0.5 hearts | - |  |
-| Duration | Modifier | Increases the duration or the amount of iterations by 1(s) | - | Clock |
-| Environmental Damage | Modifier | Allows explosions to destroy terrain | - |  |
-| Fortune | Modifier | Increases the fortune level by 1 | - |  |
-| Gravity | Modifier | Applies gravity to | - |  |
+| Area of Effect | Caster | Applies an effect in radius around the cast-location | Radius | Magic Flow Controller + Splash Potion |
+| Beam | Caster | Creates a beam that applies an effect to the first target that gets hit with the beam. | Range | ? |
+| Iterate | Caster | Executes another Caster part each time it iterates | Duration | Magic Flow Controller + Clock + Redstone Comparator |
+| Projectile | Caster | Creates a projectile that applies an effect at the location of impact | Range | Magic Flow Controller + Bow + Arrow |
+| Rune | Caster | Creates a rune that executes the rest of the spell | - | Magic Flow Controller + Magic Sigil |
+| Self | Caster | Applies an effect on the entity that used this part | - | Magic Flow Controller + Mana Interface |
+| Stream | Caster | Like a beam, but has a wider and shorter range | Range, Radius | ? |
+| Touch | Caster | Applies an effect on the block or entity that the caster looks at | - | Magic Flow Controller + Button |
+| Auto Smelt | Modifier | All mined blocks are smelted automatically | - | Magic Powder + Lava Bucket |
+| Damage | Modifier | Increases the damage by 0.5 hearts | - | ? |
+| Duration | Modifier | Increases the duration or the amount of iterations by 1(s) | - | Magic Powder + Clock + Redstone Repeater |
+| Environmental Damage | Modifier | Allows explosions to destroy terrain | - | Magic Powder + Iron Shovel + Iron Pickaxe + Iron Axe |
+| Fortune | Modifier | Increases the fortune level by 1 | - | Magic Powder + Lapis Block + Diamond |
+| Gravity | Modifier | Applies gravity | - | Magic Powder + Obsidian |
 | Heal Power | Modifier | Increases the amount of HP healed | - |  |
-| Looting | Modifier | Increases the looting level | - |  |
-| Piercing | Modifier | Allows a caster part to pierce through entities | - |  |
+| Looting | Modifier | Increases the looting level | - | Magic Powder + Lapis Block + Diamond |
+| Piercing | Modifier | Allows a caster part to pierce through entities | - | Magic Powder + Diamond Sword |
 | Power | Modifier | Increases the power by 1 | - |  |
 | Radius | Modifier | Increases the radius by 1 | - |  |
-| Range | Modifier | Increases the range by 1 | - |  |
+| Range | Modifier | Increases the range by 1 | - | Magic Powder + Arrow |
 | Ricochet | Modifier | Allows a caster part to ricochet off blocks | - |  |
 | Silk Touch | Modifier | Mines blocks with silk touch | - |  |
 | Split | Modifier | Splits a caster part into two weaker ones | - |  |
