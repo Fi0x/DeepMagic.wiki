@@ -20,6 +20,7 @@
 - Mana Booster
 - Mana Waster (Developer Item)
 - Mana Monitor
+- [Spells](Spell)
 
 ## Other Items
 - Deep Crystal
