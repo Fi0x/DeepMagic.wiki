@@ -50,7 +50,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Silk Touch | Modifier | Mines blocks with silk touch | - | ? |
 | Split | Modifier | Splits a caster part into two weaker ones | - | ? |
 | Tick Speed | Modifier | Increases the tick speed of something | - | Magic Powder + Clock + Magic Sigil |
-| Deflect | Effect |  |  |  |
+| Deflect | Effect | Arrows can not hit the target | - | Magic Converter + Shield |
 | Feather Fall | Effect |  |  |  |
 | Haste | Effect |  |  |  |
 | Heal | Effect |  |  |  |
@@ -65,11 +65,11 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Accelerate | Effect |  |  |  |
 | Blindness | Effect |  |  |  |
 | Drown | Effect |  |  |  |
-| Explosion | Effect | Creates an explosion | Environmental Damage, Power | TNT |
-| Fire Damage | Effect |  |  |  |
-| Frost Damage | Effect |  |  |  |
-| Ignition | Effect |  |  |  |
-| Knockback | Effect |  |  |  |
+| Explosion | Effect | Creates an explosion | Environmental Damage, Power | Magic Converter + TNT |
+| Fire Damage | Effect | Inflicts fire damage | - | Magic Converter + Magma Block |
+| Frost Damage | Effect | Inflicts Frost damage | - | Magic Converter + Ice |
+| Ignition | Effect | Ignites the target | Duration | Magic Converter + Flint and Steel |
+| Knockback | Effect | Adds the Knockback Effect to the spell | - | Magic Converter + Piston |
 | Magic Damage | Effect |  |  |  |
 | Midnight | Effect |  |  |  |
 | Physical Damage | Effect |  |  |  |
@@ -78,32 +78,32 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Stun | Effect |  |  |  |
 | Age | Effect |  |  |  |
 | Bind | Effect |  |  |  |
-| Blink | Effect |  |  |  |
+| Blink | Effect | Teleport a few blocks | - | Magic Converter + Ender Pearl |
 | Buff | Effect |  |  |  |
 | Charm | Effect |  |  |  |
 | Day-Night | Effect |  |  |  |
 | Dig | Effect |  |  |  |
-| Dimensional Teleport | Effect |  |  |  |
-| Dry | Effect |  |  |  |
+| Dimensional Teleport | Effect | Teleport the target to another dimension | - | Magic Converter + Ender Eye |
+| Dry | Effect | Removes Liquids | - | Magic Converter + Empty Bucket |
 | Exchange | Effect |  |  |  |
 | Fly | Effect |  |  |  |
-| Freeze | Effect |  |  |  |
+| Freeze | Effect | Freezes the target| - | Magic Converter + Snow Block |
 | Growth | Effect |  |  |  |
 | Levitate | Effect |  |  |  |
 | Life Link | Effect |  |  |  |
-| Light | Effect |  |  |  |
+| Light | Effect | Places a light-source | - | Magic Converter + Glowstone Block |
 | Lightning | Effect |  |  |  |
 | Magnet | Effect |  |  |  |
 | Mana Link | Effect |  |  |  |
 | Mark Location | Effect |  |  |  |
 | Place | Effect |  |  |  |
-| Rain | Effect |  |  |  |
+| Rain | Effect | Changes Weather to rain | - | Magic Converter + Water Bucket |
 | Repel | Effect |  |  |  |
 | Smelt | Effect |  |  |  |
-| Store | Effect |  |  |  |
+| Store | Effect | Opens an inventory to store items like in a backpack | - | Magic Converter + Chest |
 | Storm | Effect |  |  |  |
 | Summon | Effect |  |  |  |
 | Sunshine | Effect |  |  |  |
 | Swim Speed | Effect |  |  |  |
-| Teleport | Effect |  |  |  |
+| Teleport | Effect | Teleports the target to a pre-defined location | - | Magic Converter + Teleportation Crystal |
 | Total Recall | Effect |  |  |  |
