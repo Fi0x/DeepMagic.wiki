@@ -26,17 +26,17 @@ An effect is executed using a caster part. If an effect has no caster part prior
 
 | Name | Type | Effect | Modifiers | Required Items |
 | --- | --- | --- | --- | --- |
-| Area of Effect | Caster | Applies an effect in radius around the cast-location | Radius |  |
+| Area of Effect | Caster | Applies an effect in radius around the cast-location | Radius | Splash Potion |
 | Beam | Caster | Creates a beam that applies an effect to the first target that gets hit with the beam. | Range |  |
 | Iterate | Caster | Executes another Caster type each time it iterates (Default 4 times) | Duration |  |
-| Projectile | Caster | Creates a projectile that applies an effect at the location of impact | Range |  |
+| Projectile | Caster | Creates a projectile that applies an effect at the location of impact | Range | Snowball |
 | Rune | Caster | Creates a rune that executes the rest of the spell | - |  |
 | Self | Caster | Applies an effect on the entity that used this part | - |  |
 | Stream | Caster | Like a beam, but has a wider and shorter range | Range, Radius |  |
 | Touch | Caster | Applies an effect on the block or entity that the caster looks at | - |  |
-| Auto Smelt | Modifier | All mined blocks are smelted automatically | - |  |
+| Auto Smelt | Modifier | All mined blocks are smelted automatically | - | Lava Bucket |
 | Damage | Modifier | Increases the damage by 0.5 hearts | - |  |
-| Duration | Modifier | Increases the duration or the amount of iterations by 1(s) | - |  |
+| Duration | Modifier | Increases the duration or the amount of iterations by 1(s) | - | Clock |
 | Environmental Damage | Modifier | Allows explosions to destroy terrain | - |  |
 | Fortune | Modifier | Increases the fortune level by 1 | - |  |
 | Gravity | Modifier | Applies gravity to | - |  |
@@ -65,7 +65,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Accelerate | Effect |  |  |  |
 | Blindness | Effect |  |  |  |
 | Drown | Effect |  |  |  |
-| Explosion | Effect |  |  |  |
+| Explosion | Effect | Creates an explosion | Environmental Damage, Power | TNT |
 | Fire Damage | Effect |  |  |  |
 | Frost Damage | Effect |  |  |  |
 | Ignition | Effect |  |  |  |
@@ -81,7 +81,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Blink | Effect |  |  |  |
 | Buff | Effect |  |  |  |
 | Charm | Effect |  |  |  |
-| DayNight | Effect |  |  |  |
+| Day-Night | Effect |  |  |  |
 | Dig | Effect |  |  |  |
 | Dimensional Teleport | Effect |  |  |  |
 | Dry | Effect |  |  |  |
