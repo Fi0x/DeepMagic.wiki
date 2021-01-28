@@ -82,7 +82,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Buff | Effect |  |  |  |
 | Charm | Effect |  |  |  |
 | Day-Night | Effect |  |  |  |
-| Dig | Effect |  |  |  |
+| Dig | Effect | Dig the target block | Auto Smelt, Fortune, Power, Silk Touch | Magic Converter + Iron Shovel + Iron Pickaxe + Iron Axe |
 | Dimensional Teleport | Effect | Teleport the target to another dimension | - | Magic Converter + Ender Eye |
 | Dry | Effect | Removes Liquids | - | Magic Converter + Empty Bucket |
 | Exchange | Effect |  |  |  |
