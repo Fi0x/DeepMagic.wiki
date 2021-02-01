@@ -81,6 +81,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Blink | Effect | Teleport a few blocks | - | Magic Converter + Ender Pearl |
 | Buff | Effect |  |  |  |
 | Charm | Effect |  |  |  |
+| Cookie | Effect | Spawn a cookie at the target location | - | Magic Converter + Cookie |
 | Day-Night | Effect |  |  |  |
 | Dig | Effect | Dig the target block | Auto Smelt, Fortune, Power, Silk Touch | Magic Converter + Iron Shovel + Iron Pickaxe + Iron Axe |
 | Dimensional Teleport | Effect | Teleport the target to another dimension | - | Magic Converter + Ender Eye |
