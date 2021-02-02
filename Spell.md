@@ -80,7 +80,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Bind | Effect |  |  |  |
 | Blink | Effect | Teleport a few blocks | - | Magic Converter + Ender Pearl |
 | Buff | Effect |  |  |  |
-| Charm | Effect |  |  |  |
+| Charm | Effect | Make hostile mobs friendly and breed animals | - | Magic Converter + Wheat + Carrot + Seeds |
 | Cookie | Effect | Spawn a cookie at the target location | - | Magic Converter + Cookie |
 | Day-Night | Effect |  |  |  |
 | Dig | Effect | Dig the target block | Auto Smelt, Fortune, Power, Silk Touch | Magic Converter + Iron Shovel + Iron Pickaxe + Iron Axe |
