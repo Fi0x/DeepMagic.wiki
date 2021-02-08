@@ -100,7 +100,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Place | Effect |  |  |  |
 | Rain | Effect | Changes Weather to rain | - | Magic Converter + Water Bucket |
 | Repel | Effect |  |  |  |
-| Smelt | Effect |  |  |  |
+| Smelt | Effect | Replaces a block in the world with its smelting result | Power | Magic Converter + Pickaxe + Flint and Steel |
 | Store | Effect | Opens an inventory to store items like in a backpack | - | Magic Converter + Chest |
 | Storm | Effect |  |  |  |
 | Summon | Effect |  |  |  |
