@@ -33,7 +33,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Rune | Caster | Creates a rune that executes the rest of the spell | - | Magic Flow Controller + Magic Sigil |
 | Self | Caster | Applies an effect on the entity that used this part | - | Magic Flow Controller + Mana Interface |
 | Stream | Caster | Like a beam, but has a wider and shorter range | Range, Radius | ? |
-| Touch | Caster | Applies an effect on the block or entity that the caster looks at | - | Magic Flow Controller + Button |
+| Touch | Caster | Applies an effect on the block or entity that the caster looks at | - | Magic Flow Controller + Stone Button |
 | Auto Smelt | Modifier | All mined blocks are smelted automatically | - | Magic Powder + Lava Bucket |
 | Damage | Modifier | Increases the damage by 0.5 hearts | - | Magic Powder + Iron Sword |
 | Duration | Modifier | Increases the duration or the amount of iterations by 1(s) | - | Magic Powder + Clock + Redstone Repeater |
