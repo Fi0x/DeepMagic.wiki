@@ -38,7 +38,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Damage | Modifier | Increases the damage by 0.5 hearts | - | Magic Powder + Iron Sword |
 | Duration | Modifier | Increases the duration or the amount of iterations by 1(s) | - | Magic Powder + Clock + Redstone Repeater |
 | Environmental Damage | Modifier | Allows explosions to destroy terrain | - | Magic Powder + Iron Shovel + Iron Pickaxe + Iron Axe |
-| Fortune | Modifier | Increases the fortune level by 1 | - | Magic Powder + Lapis Block + Diamond |
+| Fortune | Modifier | Increases the fortune level by 1 | - | Magic Powder + Lapis Block + Emerald |
 | Gravity | Modifier | Applies gravity | - | Magic Powder + Obsidian |
 | Heal Power | Modifier | Increases the amount of HP healed by 0.5 hearts | - | Magic Powder + Golden Apple |
 | Looting | Modifier | Increases the looting level | - | Magic Powder + Lapis Block + Diamond |
