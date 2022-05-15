@@ -82,7 +82,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Buff | Effect |  |  |  |
 | Charm | Effect | Make hostile mobs friendly and breed animals | - | Magic Converter + Wheat + Carrot + Seeds |
 | Cookie | Effect | Spawn a cookie at the target location | - | Magic Converter + Cookie |
-| Day-Night | Effect |  |  |  |
+| Day-Night | Effect | Skip time 12 hours ahead | - | Magic Converter + Clock + Empty Scroll |
 | Dig | Effect | Dig the target block | Auto Smelt, Fortune, Power, Silk Touch | Magic Converter + Iron Shovel + Iron Pickaxe + Iron Axe |
 | Dimensional Teleport | Effect | Teleport the target to another dimension | - | Magic Converter + Ender Eye |
 | Dry | Effect | Removes Liquids | - | Magic Converter + Empty Bucket |
