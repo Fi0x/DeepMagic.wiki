@@ -53,7 +53,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Deflect | Effect | Arrows can not hit the target | - | Magic Converter + Shield |
 | Feather Fall | Effect |  |  |  |
 | Haste | Effect | Applies a haste effect on the target | Duration, Power | Magic Converter + Blaze Powder + Glowstone Dust |
-| Heal | Effect |  |  |  |
+| Heal | Effect | Heals the target instantly | Heal Power | Magic Converter + Golden Apple +  |
 | Mana Shield | Effect |  |  |  |
 | Mining Speed | Effect |  |  |  |
 | Mirror Shield | Effect |  |  |  |
@@ -92,7 +92,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Growth | Effect |  |  |  |
 | Levitate | Effect |  |  |  |
 | Life Link | Effect |  |  |  |
-| Light | Effect | Places a light-source | - | Magic Converter + Glowstone Dust |
+| Light | Effect | Places a light-source | - | Magic Converter + Glowstone Dust + Torch |
 | Lightning | Effect |  |  |  |
 | Magnet | Effect |  |  |  |
 | Mana Link | Effect |  |  |  |
