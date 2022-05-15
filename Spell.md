@@ -52,7 +52,7 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Tick Speed | Modifier | Increases the tick speed of something | - | Magic Powder + Clock + Magic Sigil |
 | Deflect | Effect | Arrows can not hit the target | - | Magic Converter + Shield |
 | Feather Fall | Effect |  |  |  |
-| Haste | Effect |  |  |  |
+| Haste | Effect | Applies a haste effect on the target | Duration, Power | Magic Converter + Blaze Powder + Glowstone Dust |
 | Heal | Effect |  |  |  |
 | Mana Shield | Effect |  |  |  |
 | Mining Speed | Effect |  |  |  |
@@ -62,18 +62,18 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Slowness | Effect |  |  |  |
 | Wall | Effect |  |  |  |
 | Wither | Effect |  |  |  |
-| Accelerate | Effect |  |  |  |
-| Blindness | Effect |  |  |  |
+| Accelerate | Effect | Accelerates an entity upwards | Power | Magic Converter + Redstone Block + Piston |
+| Blindness | Effect | Adds the Blindness effect to the target | Duration | Magic Converter + Obsidian |
 | Drown | Effect |  |  |  |
 | Explosion | Effect | Creates an explosion | Environmental Damage, Power | Magic Converter + TNT |
-| Fire Damage | Effect | Inflicts fire damage | - | Magic Converter + Magma Block |
-| Frost Damage | Effect | Inflicts Frost damage | - | Magic Converter + Ice |
+| Fire Damage | Effect | Inflicts fire damage | Damage | Magic Converter + Magma Block |
+| Frost Damage | Effect | Inflicts Frost damage | Damage | Magic Converter + Ice |
 | Ignition | Effect | Ignites the target | Duration | Magic Converter + Flint and Steel |
 | Knockback | Effect | Adds the Knockback Effect to the spell | - | Magic Converter + Piston |
-| Magic Damage | Effect |  |  |  |
+| Magic Damage | Effect | Inflicts Magic damage | Damage | Magic Converter + Magic Powder + Iron Sword |
 | Midnight | Effect |  |  |  |
-| Physical Damage | Effect |  |  |  |
-| Poison | Effect |  |  |  |
+| Physical Damage | Effect | Inflicts Physical damage | Damage | Magic Converter + Stone Sword |
+| Poison | Effect | Applies a poison potion effect on the target | Duration, Power | Magic Converter + Glass Bottle + Spider Eye |
 | Sink | Effect |  |  |  |
 | Stun | Effect |  |  |  |
 | Age | Effect |  |  |  |
@@ -92,19 +92,19 @@ An effect is executed using a caster part. If an effect has no caster part prior
 | Growth | Effect |  |  |  |
 | Levitate | Effect |  |  |  |
 | Life Link | Effect |  |  |  |
-| Light | Effect | Places a light-source | - | Magic Converter + Glowstone Block |
+| Light | Effect | Places a light-source | - | Magic Converter + Glowstone Dust |
 | Lightning | Effect |  |  |  |
 | Magnet | Effect |  |  |  |
 | Mana Link | Effect |  |  |  |
 | Mark Location | Effect |  |  |  |
 | Place | Effect |  |  |  |
-| Rain | Effect | Changes Weather to rain | - | Magic Converter + Water Bucket |
+| Rain | Effect | Changes Weather to rain | - | Magic Converter + Water Bucket + Boat |
 | Repel | Effect |  |  |  |
 | Smelt | Effect | Replaces a block in the world with its smelting result | Power | Magic Converter + Pickaxe + Flint and Steel |
 | Store | Effect | Opens an inventory to store items like in a backpack | - | Magic Converter + Chest |
-| Storm | Effect |  |  |  |
+| Storm | Effect | Changes the weather to storm | - | Magic Converter + Water Bucket + Arrow |
 | Summon | Effect |  |  |  |
-| Sunshine | Effect |  |  |  |
+| Sunshine | Effect | Changes the weather to sunshine | - | Magic Converter + Glowstone Block |
 | Swim Speed | Effect |  |  |  |
 | Teleport | Effect | Teleports the target to a pre-defined location | - | Magic Converter + Teleportation Crystal |
 | Total Recall | Effect |  |  |  |
